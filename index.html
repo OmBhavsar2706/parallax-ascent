@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ascent: a parallax scroll from valley to orbit</title>
+<meta name="claude:search" content="Parallax scrolling page that climbs from a dawn valley through clouds and thin air into space. Layered ridges, clouds, a hot air balloon, stars and a ringed planet move at different speeds while the sky changes color. Also called a scrollytelling or depth-of-field scroll demo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky"></div>
+<div id="stars"><i data-d="0.15"></i><i data-d="0.3"></i><i data-d="0.5"></i></div>
+<aside class="meter" aria-live="off"><span>Altitude</span><b id="alt">0 m</b><div class="bar"><i id="barfill"></i></div></aside>
+
+<main>
+<section class="s s1">
+  <div class="sun" data-s=".55"></div>
+  <svg class="ridge r1" data-s=".5" viewBox="0 0 1440 420" preserveAspectRatio="none"><path d="M0 220L120 160 260 230 420 120 560 210 700 100 860 200 1000 130 1160 220 1300 150 1440 210V420H0z"/></svg>
+  <svg class="ridge r2" data-s=".32" viewBox="0 0 1440 420" preserveAspectRatio="none"><path d="M0 260L160 190 300 270 480 170 640 260 800 160 980 270 1140 190 1300 270 1440 220V420H0z"/></svg>
+  <svg class="ridge r3" data-s=".16" viewBox="0 0 1440 420" preserveAspectRatio="none"><path d="M0 300L140 240 320 310 520 230 700 320 900 240 1100 320 1260 250 1440 300V420H0z"/></svg>
+  <svg class="ridge r4" data-s="0" viewBox="0 0 1440 420" preserveAspectRatio="none"><path d="M0 340C200 300 300 350 520 330S900 290 1100 340 1360 330 1440 320V420H0z"/></svg>
+  <svg class="pines" data-s="-.2" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice"><path d="M0 300V230l22-70 22 70-12 0 24 50-12 0 20 40zM120 300V240l18-60 18 60-10 0 20 40zM1290 300V220l24-80 24 80-12 0 26 50-14 0 22 30zM1380 300V250l16-54 16 54-8 0 18 50z"/></svg>
+  <div class="copy c1" data-s="-.08"><h1>Ascent</h1><p>Scroll slowly. Every layer on this page moves at its own pace, and the valley is about to fall away.</p></div>
+  <div class="cue">Keep scrolling</div>
+</section>
+
+<section class="s s2">
+  <svg class="cloud" data-s=".5" data-x="-.15" style="top:6%;left:8%;width:46vw" viewBox="0 0 400 120"><path d="M20 100a40 40 0 0 1 20-72 60 60 0 0 1 112-14 50 50 0 0 1 84 22 44 44 0 0 1 120 64z"/></svg>
+  <svg class="cloud" data-s=".3" data-x=".2" style="top:34%;right:2%;width:38vw" viewBox="0 0 400 120"><path d="M20 100a40 40 0 0 1 20-72 60 60 0 0 1 112-14 50 50 0 0 1 84 22 44 44 0 0 1 120 64z"/></svg>
+  <svg class="cloud" data-s="-.1" data-x="-.25" style="top:66%;left:-6%;width:56vw" viewBox="0 0 400 120"><path d="M20 100a40 40 0 0 1 20-72 60 60 0 0 1 112-14 50 50 0 0 1 84 22 44 44 0 0 1 120 64z"/></svg>
+  <div class="balloon" data-s="-.35" data-x=".12"><svg viewBox="0 0 120 180"><g class="sway"><path d="M60 8C20 8 6 42 18 76c8 22 22 34 30 44h24c8-10 22-22 30-44C114 42 100 8 60 8z" fill="#d9573f"/><path d="M60 8C42 24 38 100 48 120h24c10-20 6-96-12-112z" fill="#f2d49b"/><path d="M60 8c-8 30-6 80 0 112" fill="none" stroke="#7a2e22" stroke-width="2"/><path d="M48 120l-6 26M72 120l6 26M60 120v26" stroke="#3a2a22" stroke-width="2"/><rect x="40" y="146" width="40" height="24" rx="3" fill="#8a5a35"/></g></svg></div>
+  <div class="copy c2" data-s="-.05"><h2>Through the clouds</h2><p>Near layers rush past, far ones barely move. That gap in speed is the whole trick, and it reads as depth.</p></div>
+  <svg class="cloud front" data-s="-.45" data-x=".3" style="top:84%;right:-10%;width:60vw" viewBox="0 0 400 120"><path d="M20 100a40 40 0 0 1 20-72 60 60 0 0 1 112-14 50 50 0 0 1 84 22 44 44 0 0 1 120 64z"/></svg>
+</section>
+
+<section class="s s3">
+  <div class="copy c3" data-s="-.05"><h2>The air thins out</h2><p>The sky darkens from the top down. Past this point there is no weather, only distance.</p></div>
+  <div class="sat" data-s="-.4" data-x="-.3"><svg viewBox="0 0 120 60"><rect x="46" y="22" width="28" height="16" rx="3" fill="#cfd6e8"/><rect x="4" y="26" width="38" height="8" fill="#6f8bd1"/><rect x="78" y="26" width="38" height="8" fill="#6f8bd1"/><path d="M60 22v-10M56 12h8" stroke="#cfd6e8" stroke-width="2"/></svg></div>
+  <div class="curve" data-s=".25"></div>
+</section>
+
+<section class="s s4">
+  <div class="moon" data-s=".6"></div>
+  <svg class="planet" data-s=".25" viewBox="0 0 600 400"><defs><radialGradient id="pg" cx=".35" cy=".3"><stop offset="0" stop-color="#e9a77a"/><stop offset=".6" stop-color="#9b4f6a"/><stop offset="1" stop-color="#2d1b45"/></radialGradient></defs><ellipse cx="300" cy="200" rx="290" ry="52" fill="none" stroke="#c9b6e8" stroke-opacity=".5" stroke-width="10" transform="rotate(-14 300 200)"/><circle cx="300" cy="200" r="130" fill="url(#pg)"/><path d="M180 205c60 30 180 30 240-5" fill="none" stroke="#2d1b45" stroke-opacity=".35" stroke-width="6"/><ellipse cx="300" cy="200" rx="290" ry="52" fill="none" stroke="#e6dcf5" stroke-opacity=".8" stroke-width="10" stroke-dasharray="460 700" stroke-dashoffset="-330" transform="rotate(-14 300 200)"/></svg>
+  <div class="copy c4" data-s="-.05"><h2>Orbit</h2><p>You scrolled about a hundred kilometres. Go back and watch the layers part again.</p><a class="btn" href="#" id="top">Return to the valley</a></div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
